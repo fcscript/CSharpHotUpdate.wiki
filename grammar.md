@@ -21,7 +21,7 @@
 <p>int []array = {1, 2, 3, 5, 8, 9};</p>
 <p>数组的显式释放</p>
 <p>array = NULL;</p>
-<a href="array.txt">数组头文件</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/array">数组头文件</a>
 <p>List不支持List或map的嵌套</p>
 <h2>map, 模板类</h2>
 <p>map  &#60key, value&#62</p>
