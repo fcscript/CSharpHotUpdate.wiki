@@ -1,0 +1,20 @@
+* Fast C Script
+** 简介
+这是一个基于C++, C#简单语法的动态解释语言。目的在于提供一个简单高效,语法灵活的动态解释语言。
+它专为游戏开发而生, 是为LUA的替换方案而生。
+** 优势
+1. 支持所有的C，C++原生数据类型, 更省内存。
+1. 支持所有的C,C++操作运算符。
+1. 支持utf8, utf16的字符串类型，字符串组合效率更高。
+1. 支持数组, List模板。
+1. 支持hash_map模板。
+1. 支持hash_map模板的迭代器遍历时删除或添加容器的节点，而不影响遍历操作。
+1. 精确的内存回收，没有延迟GC的开销，不会跑一段时间后卡一下的问题。
+1. 支持对象，支持对象的构造函数与析构函数。
+1. 支持函数内联，减少函数调用的开销。
+1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix等。
+1. 与C#等其他平台互调更安全，不用担心内存泄露的问题。
+** 语法简介
+[[file:///I:/github/https---github.com-fcscript-public/Help/grammar.html][我要了解]]
+** GitHub
+[[https://github.com/fcscript/https---github.com-fcscript-public/][GitHub地址]]
