@@ -115,7 +115,7 @@
 <p>数组使用 value 关键字读取属性</p>
 <p>map使用 key, value 关键字读取key与value</p>
 <p>只需要在自定义的类成员变量前面添加[XmlElementAttribute]标签就可以了</p>
-<a href="xml.txt">XML代码与配置示例</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/xml">XML代码与配置示例</a>
 <h2>inline</h2>
 <p>支持C++关键字inline, 标记inline的函数，调用时会内嵌到调用处，可以省去函数调用的开销，是优化的神器</p>
 <p>好处：减少函数调用开销，提升性能</p>
@@ -167,7 +167,7 @@
 <h2>图形对象的扩展</h2>
 <p>支持以下图形对象</p>
 <p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, FrustumBox, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D</p>
-<a href="graphic.txt">接口文档</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/graphic">接口文档</a>
 <h2>IEnumerator 协程</h2>
 <p>class  IEnumerator  // 这个类似于Delegate</p>
 <p>{</p>
