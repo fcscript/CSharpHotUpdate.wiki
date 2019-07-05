@@ -10,7 +10,7 @@
 <p>StringW    utf16编码的字符串</p>
 <p>StringA 与 StringW 可以相互赋值</p>
 <p></p>
-<a href="string.txt">字符串头文件</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/string">字符串头文件</a>
 <h2>数组模板类</h2>
 <p>数组不分动态与固定，都是动态数据，不管是new出来的, 都是数组对象，都可以调用数组的接口方法</p>
 <p>初始化方法一</p>
