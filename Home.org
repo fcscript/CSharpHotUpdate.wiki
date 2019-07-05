@@ -15,6 +15,6 @@
 1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix等。
 1. 与C#等其他平台互调更安全，不用担心内存泄露的问题。
 ** 语法简介
-[[https://github.com/fcscript/https---github.com-fcscript-public/Help/grammar.html][我要了解]]
+[[https://github.com/fcscript/https---github.com-fcscript-public/blob/master/Help/grammar.html][我要了解]]
 ** GitHub
 [[https://github.com/fcscript/https---github.com-fcscript-public/][GitHub地址]]
