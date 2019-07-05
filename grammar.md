@@ -29,7 +29,7 @@
 <p>map不支持List或map的嵌套</p>
 <p>list, map为什么不支持嵌套，主要是为了性能，也是为了简化VM的代码</p>
 <h2>系统函数接口</h2>
-<a href="system.txt">系统函数头文件</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/system">系统函数头文件</a>
 <h2>序列化流</h2>
 <a href="serialize.txt">序列化头文件</a>
 <h2>if</h2>
