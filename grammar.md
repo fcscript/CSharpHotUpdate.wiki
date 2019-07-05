@@ -25,7 +25,7 @@
 <p>List不支持List或map的嵌套</p>
 <h2>map, 模板类</h2>
 <p>map  &#60key, value&#62</p>
-<a href="map.txt">map模板头文件</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/map">map模板头文件</a>
 <p>map不支持List或map的嵌套</p>
 <p>list, map为什么不支持嵌套，主要是为了性能，也是为了简化VM的代码</p>
 <h2>系统函数接口</h2>
