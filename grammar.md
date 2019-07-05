@@ -1,4 +1,4 @@
-<a href="index.html">返回主页</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki">返回主页</a>
 <h2>基础数据类型</h2>
 <p>支持所有C基础数据类型</p>
 <p>char, bool, byte, short, ushort, wchar, int, uint, float, int64, uint64, double</p>
@@ -223,4 +223,4 @@
 <p>(5), 支持断住后，代码跳转的功能，可以在当前函数内任意位置跳转，像VC++调试器一样 </p>
 <p>(6), 可以运行时切换调试与非调试的功能，优化性能。 </p>
 <p>(7), 支持局部变量，全局变量，this成员变量的控制台显示与修改  </p>
-<a href="index.html">返回主页</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki">返回主页</a>
