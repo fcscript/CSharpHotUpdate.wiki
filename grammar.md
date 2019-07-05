@@ -31,7 +31,7 @@
 <h2>系统函数接口</h2>
 <a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/system">系统函数头文件</a>
 <h2>序列化流</h2>
-<a href="serialize.txt">序列化头文件</a>
+<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/serialize">序列化头文件</a>
 <h2>if</h2>
 <p>语法与C, C++, C#语法完全一致</p>
 <p>if(exp){}</p>
