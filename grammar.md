@@ -58,6 +58,17 @@
 <p>支持整数，UTF8字符串，区段;</p>
 <p>整数的switch, 与C, C++, C#语法一致;</p>
 <p>字符串的switch, 与C#语法一致;</p>
+<p>switch(str)</p>
+<p>{</p>
+<p>&ensp;&ensp;&ensp;&ensp;case "a1":</p>
+<p>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;return 1;</p>
+<p>&ensp;&ensp;&ensp;&ensp;case "a2":</p>
+<p>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;return 2;</p>
+<p>&ensp;&ensp;&ensp;&ensp;case "a3":</p>
+<p>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;return 3;</p>
+<p>&ensp;&ensp;&ensp;&ensp;default:</p>
+<p>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;break;</p>
+<p>}</p>
 <p>区段switch是这里自创的，语法示例如下：</p>
 <p>switch(n1)</p>
 <p>{</p>
