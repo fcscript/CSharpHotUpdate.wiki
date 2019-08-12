@@ -12,7 +12,7 @@
 1. 精确的内存回收，没有延迟GC的开销，不会跑一段时间后卡一下的问题。
 1. 支持对象，支持对象的构造函数与析构函数。
 1. 支持函数内联，减少函数调用的开销。
-1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix等。
+1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix, Color, Color32等。
 1. 与C#等其他平台互调更安全，不用担心内存泄露的问题。
 ** 语法简介
 [[https://github.com/fcscript/https---github.com-fcscript-public/wiki/grammar][我要了解]]
