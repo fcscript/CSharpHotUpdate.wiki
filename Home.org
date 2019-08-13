@@ -18,6 +18,6 @@
 [[https://github.com/fcscript/https---github.com-fcscript-public/wiki/grammar][我要了解]]
 ** GitHub
 [[https://github.com/fcscript/https---github.com-fcscript-public/][GitHub地址]]
-** QQ群
+** QQ交流群
 894840241
 入群答案：游戏开发
