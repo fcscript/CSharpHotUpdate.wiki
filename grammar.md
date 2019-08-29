@@ -78,7 +78,7 @@
 <p>&ensp;&ensp;&ensp;&ensp;default:</p>
 <p>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;break;</p>
 <p>}</p>
-<p>区段switch是这里自创的，语法示例如下：</p>
+<p>区段switch是这里独创的，语法示例如下：</p>
 <p>switch(n1)</p>
 <p>{</p>
 <p>&ensp;&ensp;&ensp;&ensp;case [0, 100):  // 如果 n1 >= 0 && n1 < 100</p>
