@@ -218,7 +218,7 @@
 <p>停止所有的协程</p>
 <p>StopAllCoroutine(); </p>
 <h2>跨平台交互</h2>
-<p>其他平台需要调用脚本的接口，需要先将脚本内的类名或函数名添加export标记</p>
+<p>其他平台需要调用脚本的接口，需要先将脚本内的类名或函数名添加export或internal标记</p>
 <p>例：</p>
 <p>export  void  main()</p>
 <p>{</p>
