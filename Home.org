@@ -19,10 +19,9 @@
 1. 支持inline优化, 可以大幅减少函数调用开销。
 1. String不为NULL, 总是有效，避免各种null 检测。
    并有比C#的String还有丰富高效的接口
-1. 高效的消息反射与xml反射，有它了，不再需要protocol buffer。
-   \nxml反射功能，比C#的还要强大高效
+1. 高效的消息反射与xml反射，有它了，不再需要protocol buffer。xml反射功能，比C#的还要强大高效
 1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix, Color, Color32等。
-1. 与C#等其他平台互调更安全，不用担心内存泄露的问题。
+1. 与C#等其他平台互调更安全，更高效，不用担心内存泄露的问题。
 ** 语法简介
 [[https://github.com/fcscript/https---github.com-fcscript-public/wiki/grammar][我要了解]]
 ** GitHub
