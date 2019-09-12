@@ -25,7 +25,7 @@
 ** 语法简介
 [[https://github.com/fcscript/https---github.com-fcscript-public/wiki/grammar][我要了解]]
 ** 性能对比
-[[https://github.com/fcscript/https---github.com-fcscript-public/blob/master/ULuaTest/性能测试结果.txt][性能测试对比]]
+[[https://github.com/fcscript/https---github.com-fcscript-public/blob/master/ULuaTest/Profiler.txt][性能测试对比]]
 ** GitHub
 [[https://github.com/fcscript/https---github.com-fcscript-public/][GitHub地址]]
 ** QQ交流群
