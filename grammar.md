@@ -186,7 +186,7 @@
 <p>注意：强制转换使用(), 并不是staic_cast</p>
 <h2>图形对象的扩展</h2>
 <p>支持以下图形对象</p>
-<p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, FrustumBox, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D</p>
+<p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, Bounds, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D, Quaternion</p>
 <a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/graphic">接口文档</a>
 <h2>IEnumerator 协程</h2>
 <p>class  IEnumerator  // 这个类似于Delegate</p>
@@ -217,6 +217,11 @@
 <p>StopCoroutine(类名, 类成员函数名);</p>
 <p>停止所有的协程</p>
 <p>StopAllCoroutine(); </p>
+<h2>异步await</h2>
+<p>支持awit异步接口，语法参考C#的await</p>
+<p>Unity中的导出插件会自动生成带Task返回值的wrap接口</p>
+<p>如下接口：</p>
+<p>public static Task<int> LoadResource(string szName)</p>
 <h2>跨平台交互</h2>
 <p>其他平台需要调用脚本的接口，需要先将脚本内的类名或函数名添加export或internal标记</p>
 <p>例：</p>
