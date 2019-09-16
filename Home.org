@@ -22,6 +22,7 @@
 1. 高效的消息反射与xml反射，有它了，不再需要protocol buffer。xml反射功能，比C#的还要强大高效
 1. 支持内置的图形对象，如Vector2, Vector3, Vector4, Panel, Ray, Matrix, Color, Color32等。
 1. 与C#等其他平台互调更安全，更高效，不用担心内存泄露的问题。
+1. 脚本中wrap对象与C#中真实对象的生命周期一样，无需定时检测释放。
 ** 语法简介
 [[https://github.com/fcscript/https---github.com-fcscript-public/wiki/grammar][我要了解]]
 ** 性能对比
