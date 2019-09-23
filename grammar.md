@@ -188,7 +188,8 @@
 <p>支持以下图形对象</p>
 <p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, Bounds, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D, Quaternion</p>
 <a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/graphic">接口文档</a>
-<h2>IEnumerator 协程</h2>
+<h2>IEnumerator/FCEnumerator 协程</h2>
+<p>国为与C#中IEnumerator名字冲突,也可以用FCEnumerator来替代</p>
 <p>class  IEnumerator  // 这个类似于Delegate</p>
 <p>{</p>
 <p>&ensp;&ensp;&ensp;&ensp;// 功能：启动协程</p>
@@ -197,6 +198,15 @@
 <p>&ensp;&ensp;&ensp;&ensp;public void Stop();</p>
 <p>&ensp;&ensp;&ensp;&ensp;// 功能：唤醒wait的协程</p>
 <p>&ensp;&ensp;&ensp;&ensp;public void Wakeup();</p>
+<p>&ensp;&ensp;&ensp;&ensp;以下是兼容C#的接口，因为C#不能有全局函数</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StartCoroutine(Object obj, param Object []params);</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StartCoroutine(FCEnumerator ins);</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StopCoroutine(FCEnumerator ins);</p>
+<p>&ensp;&ensp;&ensp;&ensp;按函数名停止协程，szFuncName必须是字符串常量</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StopCoroutine(StringA szFuncName);</p>
+<p>&ensp;&ensp;&ensp;&ensp;按类名与成员函数名停止协程，szClassName, szFuncName必须是字符串常量</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StopCoroutine(StringA szClassName, StringA szFuncName);</p>
+<p>&ensp;&ensp;&ensp;&ensp;public static FCEnumerator StopAllCoroutine();</p>
 <p>};</p>
 <p>协程对象是IEnumerator, 基本功能与API与c#基本一样</p>
 <p>协程启动接口StartCoroutine</p>
