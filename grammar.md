@@ -189,7 +189,7 @@
 <p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, Bounds, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D, Quaternion</p>
 <a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/graphic">接口文档</a>
 <h2>IEnumerator/FCEnumerator 协程</h2>
-<p>国为与C#中IEnumerator名字冲突,也可以用FCEnumerator来替代</p>
+<p>因为与C#中IEnumerator名字冲突,也可以用FCEnumerator来替代</p>
 <p>class  IEnumerator  // 这个类似于Delegate</p>
 <p>{</p>
 <p>&ensp;&ensp;&ensp;&ensp;// 功能：启动协程</p>
