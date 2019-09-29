@@ -136,6 +136,12 @@
 <p>map使用 key, value 关键字读取key与value</p>
 <p>只需要在自定义的类成员变量前面添加[XmlElementAttribute]标签就可以了</p>
 <a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/xml">XML代码与配置示例</a>
+<h2>Json读写</h2>
+<p>支持Json的读写，接口在os类中</p>
+<p>public static bool ReadJson<_Ty>(_Ty pJsonRoot, StringA szJson)</p>
+<p>public static StringA  WriteJson<_Ty>(_Ty pJsonRoot)</p>
+<p>例：</p>
+<p>bool bSuc = os.ReadJson(msg, szJson);</p>
 <h2>inline</h2>
 <p>支持C++关键字inline, 标记inline的函数，调用时会内嵌到调用处，可以省去函数调用的开销，是优化的神器</p>
 <p>好处：减少函数调用开销，提升性能</p>
