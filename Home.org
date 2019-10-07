@@ -34,6 +34,7 @@
 1. [[https://github.com/fcscript/https---github.com-fcscript-public/tree/master/UnityDemo/Assets/Scene/04_Xml][04_Xml]]展示Xml的读写
 1. [[https://github.com/fcscript/https---github.com-fcscript-public/tree/master/UnityDemo/Assets/Scene/05_coroutine][05_coroutine]]展示协程的使用与C#中的委托与脚本的交互
 1. [[https://github.com/fcscript/https---github.com-fcscript-public/tree/master/UnityDemo/Assets/Scene/Profiler][Profiler]]展示脚本的12个性能测试用例
+1. [[https://github.com/fcscript/https---github.com-fcscript-public/tree/master/Demo][Demo]]展示脚本自身语法对象的应用
 ** GitHub
 [[https://github.com/fcscript/https---github.com-fcscript-public/][GitHub地址]]
 ** QQ交流群
