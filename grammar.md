@@ -1,4 +1,4 @@
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki">返回主页</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki">返回主页</a>
 <h2>基础数据类型</h2>
 <p>支持所有C基础数据类型</p>
 <p>char, bool, byte, short, ushort, wchar, int, uint, float, int64, uint64, double</p>
@@ -7,12 +7,12 @@
 <p>对于int数据类型，操作符运算有额外的优化，运算效率最高，建议尽量使用int数据类型</p>
 <h2>FCType</h2>
 <p>可表示自定义类的类型或跨平台导入类的类型</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/FCObject">FCType类接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/FCObject">FCType类接口</a>
 <p>Type nType = typeof(CTest)</p>
 <p></p>
 <h2>FCObject</h2>
 <p>通用的class指针，可指向自定义的或外部导入的类</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/FCObject">FCObject类接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/FCObject">FCObject类接口</a>
 <p></p>
 <h2>IntPtr</h2>
 <p>跨平台的指针，可以将脚本的字符串对象，或数组的数据转换成IntPtr, 传递给宿主语言，用于高效的数据传输</p>
@@ -22,7 +22,7 @@
 <p>StringW    utf16编码的字符串</p>
 <p>StringA 与 StringW 可以相互赋值</p>
 <p></p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/string">字符串类接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/string">字符串类接口</a>
 <h2>数组模板类</h2>
 <p>数组不分动态与固定，都是动态数据，不管是new出来的, 都是数组对象，都可以调用数组的接口方法</p>
 <p>初始化方法一</p>
@@ -33,17 +33,17 @@
 <p>int []array = {1, 2, 3, 5, 8, 9};</p>
 <p>数组的显式释放</p>
 <p>array = NULL;</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/array">List模板接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/array">List模板接口</a>
 <p>List不支持List或map的嵌套</p>
 <h2>map, 模板类</h2>
 <p>map  &#60key, value&#62</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/map">map模板接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/map">map模板接口</a>
 <p>map不支持List或map的嵌套</p>
 <p>list, map为什么不支持嵌套，主要是为了性能，也是为了简化VM的代码</p>
 <h2>系统函数接口</h2>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/system">系统函数接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/system">系统函数接口</a>
 <h2>序列化流</h2>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/serialize">序列化接口</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/serialize">序列化接口</a>
 <h2>if</h2>
 <p>语法与C, C++, C#语法完全一致</p>
 <p>if(exp){}</p>
@@ -138,7 +138,7 @@
 <p>数组使用 value 关键字读取属性</p>
 <p>map使用 key, value 关键字读取key与value</p>
 <p>只需要在自定义的类成员变量前面添加[XmlElementAttribute]标签就可以了</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/xml">XML代码与配置示例</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/xml">XML代码与配置示例</a>
 <h2>Json读写</h2>
 <p>支持Json的读写，接口在os类中</p>
 <p>public static bool ReadJson<_Ty>(_Ty pJsonRoot, StringA szJson)</p>
@@ -196,7 +196,7 @@
 <h2>图形对象的扩展</h2>
 <p>支持以下图形对象</p>
 <p>Vector2, Vector3, Vector4, Plane, Matrix, BoundBox, Ray, Bounds, Sphere, IntRect, Rect, Color, Color32, Bezier2D, Bezier3D, Quaternion</p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki/graphic">接口文档</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki/graphic">接口文档</a>
 <h2>IEnumerator/FCEnumerator 协程</h2>
 <p>因为与C#中IEnumerator名字冲突,也可以用FCEnumerator来替代</p>
 <p>class  IEnumerator  // 这个类似于Delegate</p>
@@ -266,4 +266,4 @@
 <p>(5), 支持断住后，代码跳转的功能，可以在当前函数内任意位置跳转，像VC++调试器一样 </p>
 <p>(6), 可以运行时切换调试与非调试的功能，优化性能。 </p>
 <p>(7), 支持局部变量，全局变量，this成员变量的控制台显示与修改  </p>
-<a href="https://github.com/fcscript/https---github.com-fcscript-public/wiki">返回主页</a>
+<a href="https://github.com/fcscript/CSharpHotUpdate/wiki">返回主页</a>
