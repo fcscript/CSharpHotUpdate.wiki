@@ -2,6 +2,10 @@
    {
        // 功能：设置读模式, 流的数据由外部指定
        public void ReadMode(list<char> array, int nStart, int nSize);
+       // 功能：设置读模式, 流的数据由已知的流中获取
+       // 参数：nStart - 开始的位置
+       //       nSize - 数据流的长度
+       public void ReadMode(FCSerialize ar, int nStart, int nSize);
        // 功能：设置读模式, 流的数据由外部指定
        public void ReadMode(StringA szData);
        // 功能：设置写模式, 流的内存外部指定
@@ -33,6 +37,7 @@
        // 参数：nSize - 新的缓冲区的长度
        // 说明：这个仅在写入模式下有效
        public bool Reserve(int nSize);
+       
        // 功能：读或写一个变量
        // 参数：value - 任意数据类型（基本数据类型 + 自定义的class)
        // 说明：value默认是引用传递的，如果class，读模式下如果为NULL，就会自动创建一个       
