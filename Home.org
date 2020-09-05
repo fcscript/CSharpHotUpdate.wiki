@@ -38,6 +38,7 @@
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Assets/Scene/05_coroutine][05_coroutine]]展示协程的使用与C#中的委托与脚本的交互--[[https://github.com/fcscript/CSharpHotUpdate/blob/master/UnityDemo/Script/fccode/005_coroutine.cs][(代码)]]
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Assets/Scene/06_msg][06_msg]]展示C#传二进制消息流给脚本解析
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Assets/Scene/08_await][08_await]]展示Await异步调用--[[https://github.com/fcscript/CSharpHotUpdate/blob/master/UnityDemo/Script/fccode/008_await.cs][(代码)]]
+1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Assets/Scene/09_protobuf][09_protobuf]]展示protobuf协议--[[https://github.com/fcscript/CSharpHotUpdate/blob/master/UnityDemo/Script/fccode/009_protobuf.cs][(代码)]]
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Assets/Scene/Profiler][Profiler]]展示脚本的12个性能测试用例
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo][Demo]]展示脚本自身语法对象的应用
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Script][VS脚本工程]]展示使用VS工具编写脚本代码，带语法提示的
