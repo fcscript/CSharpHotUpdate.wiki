@@ -37,7 +37,6 @@
        // 参数：value - 任意数据类型（基本数据类型 + 自定义的class)
        // 说明：value默认是引用传递的，如果class，读模式下如果为NULL，就会自动创建一个       
        public void ReadWrite<_Ty>(_Ty value);
-
        // 功能：从字符串的指定位置，读取一个定长的字符串，并写入到value中
        // 参数：value - 输入并输出的字符串变量
        //       nStart - 从value的指定写入位置
