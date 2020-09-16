@@ -60,6 +60,9 @@
 <h2>for</h2>
 <p>语法与C, C++, C#语法完全一致</p>
 <p>for( ;exp; ) exp2;</p>
+<p>简单的自增或自减的for循环有特殊的优化，性能更优</p>
+<p>for(int i = 0; i＜count; ++i) exp2</p>
+<p>for(int i = size; i>min; --i) exp2</p>
 <h2>while</h2>
 <p>语法与C, C++, C#语法完全一致</p>
 <p>while(exp){...}</p>
