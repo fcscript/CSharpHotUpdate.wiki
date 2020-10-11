@@ -8,7 +8,7 @@
 <h2>FCType</h2>
 <p>可表示自定义类的类型或跨平台导入类的类型</p>
 <a href="https://github.com/fcscript/CSharpHotUpdate/wiki/FCObject">FCType类接口</a>
-<p>Type nType = typeof(CTest)</p>
+<p>FCType nType = typeof(CTest)</p>
 <p></p>
 <h2>FCObject</h2>
 <p>通用的class指针，可指向自定义的或外部导入的类</p>
