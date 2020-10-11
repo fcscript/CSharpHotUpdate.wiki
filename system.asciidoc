@@ -19,7 +19,7 @@
        public static StringA time_desc();
        // 功能：将当前时间的六个分量拷贝到一个INT数组
        //       a[0] = year; a[1] = month; a[2] = day; a[3] = hour; a[4] = minute; a[5] = second;
-       public static void TimeToArray(list<int> array);
+       public static void TimeToArray(List<int> array);
        // 功能：返回class实例ins的引用计数,调试用的接口
        pulbic static int  GetRef(ins);
        // 功能：返回class实例ins的弱引用计数,调试用的接口
