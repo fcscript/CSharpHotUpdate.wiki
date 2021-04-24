@@ -270,6 +270,7 @@
 <p>(6), 可以运行时切换调试与非调试的功能，优化性能。 </p>
 <p>(7), 支持局部变量，全局变量，this成员变量的控制台显示与修改  </p>
 <h2>系统广播</h2>
+<a href="https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo/018-%E5%B9%BF%E6%92%AD">案例代码</a>
 <p>你可以对全局函数或类的成员函数添加一个标签[Boardcast]</p>
 <p>格式如：[Boardcast("GroupName"，Level)]</p>
 <p>GroupName是函数的分组的名字，Level是调用的先后顺序</p>
@@ -277,4 +278,5 @@
 <p>利用这个功能，可以将不同模块的代码解耦，各个模块不需要互相引用</p>
 <p>只需要调用System.Broadcast(分组名，参数1，参数2,...)，就可以实现模块之间的通信</p>
 <p>最大的好外，上层不需要再使用一个管理器去转发事件通知，也不需要维护这些对象的生命周期</p>
+<p> </p>
 <a href="https://github.com/fcscript/CSharpHotUpdate/wiki">返回主页</a>
