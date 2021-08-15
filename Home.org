@@ -44,6 +44,7 @@
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo][Demo]]展示脚本自身语法对象的应用
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/UnityDemo/Script][VS脚本工程]]展示使用VS工具编写脚本代码，带语法提示的
 1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo/018-%E5%B9%BF%E6%92%AD][系统广播工程]]展示系统广播功能
+1. [[https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo/020-excel][Excel示例]]展示Excel的使用[[https://github.com/fcscript/CSharpHotUpdate/tree/master/Demo/excel][导表工具]]
 ** GitHub
 [[https://github.com/fcscript/CSharpHotUpdate/][GitHub地址]]
 ** QQ交流群
