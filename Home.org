@@ -27,6 +27,7 @@
 1. 支持协程，支持异步编程await
 1. 默认支持Protobuf 3.0,可修改导出插件扩展
 1. 支持系统广播批量调用函数,适合框架解耦
+1. 内置二维表格对象FCExcel,高效，省内存，超高速加载，比Protocol还省内存
 ** 语法简介
 [[https://github.com/fcscript/CSharpHotUpdate/wiki/grammar][我要了解]]
 ** 性能对比
